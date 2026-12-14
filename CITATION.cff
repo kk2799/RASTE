@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software or method in your research, please cite the following paper."
+type: software
+title: "RASTE"
+repository-code: "https://github.com/kk2799/RASTE"
+license: "MIT"
+authors:
+  - family-names: "Liu"
+    given-names: "Zhengkun"
+    orcid: "https://orcid.org/0009-0000-6417-7380"
+  - family-names: "Ren"
+    given-names: "Jiawei"
+  - family-names: "Xu"
+    given-names: "Ji"
+    orcid: "https://orcid.org/0000-0002-3754-228X"
+  - family-names: "Sui"
+    given-names: "Fusheng"
+  - family-names: "Yan"
+    given-names: "Yonghong"
+preferred-citation:
+  type: article
+  title: "Rhythm-aware adaptive spectro-temporal enhancement for underwater acoustic target recognition"
+  authors:
+    - family-names: "Liu"
+      given-names: "Zhengkun"
+      orcid: "https://orcid.org/0009-0000-6417-7380"
+    - family-names: "Ren"
+      given-names: "Jiawei"
+    - family-names: "Xu"
+      given-names: "Ji"
+      orcid: "https://orcid.org/0000-0002-3754-228X"
+    - family-names: "Sui"
+      given-names: "Fusheng"
+    - family-names: "Yan"
+      given-names: "Yonghong"
+  journal: "The Journal of the Acoustical Society of America"
+  volume: 160
+  issue: 2
+  start: 1182
+  end: 1198
+  year: 2026
+  month: 8
+  issn: "1520-8524"
+  publisher:
+    name: "Acoustical Society of America (ASA)"
+  doi: "10.1121/10.0044109"
+  url: "https://doi.org/10.1121/10.0044109"
